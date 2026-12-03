@@ -14,6 +14,28 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ---
 
+### 2026-12-02 · Publishing · who: S. Davis (instructor) · version: v0.2 (no change to the story)
+
+**Kind of change:** process (the repository moves to the class organization, so its addresses change)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** Whether to move this template from the research group's GitHub organization to the new class organization, and then to do it and fix the links.
+
+**What it gave us:** The repository is now `Stanford-ESS115/ess115-project-template`. The story is at https://stanford-ess115.github.io/ess115-project-template/ and the comparison of versions is at https://stanford-ess115.github.io/ess115-project-template/compare.html. The links in the README and on the course's Canvas page were changed to match. The addresses in the entry below are the old ones and no longer work; they are left as written because the log is a record.
+
+**How it was checked:**
+
+- By the AI: before the move, every file was searched for the old address (two links in the README, and the entry below). After the move, the repository's settings were read back (still public, still a template, page published from `main`) and the story and comparison pages were loaded at their new addresses.
+
+**What we kept, changed or threw out, and why:** Nothing in the story changed.
+
+**Not yet checked:**
+
+- Whether anyone outside the class had saved the old story address. GitHub redirects the old repository address but not the old page address.
+
+---
+
 ### 2026-11-24 · Publishing · who: S. Davis (instructor) · version: v0.2 (no change to the story)
 
 **Kind of change:** process (the repository is made public and the story is published with GitHub Pages)
