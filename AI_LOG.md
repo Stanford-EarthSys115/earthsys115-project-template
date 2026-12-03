@@ -16,6 +16,28 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ### 2026-12-02 · Publishing · who: S. Davis (instructor) · version: v0.2 (no change to the story)
 
+**Kind of change:** process (the organization and repository are renamed, so the addresses change again)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** To use the course's correct abbreviation, EarthSys 115, in the names of the class organization and its repositories. The course is not an ESS course.
+
+**What it gave us:** The repository is now `Stanford-EarthSys115/earthsys115-project-template`. The story is at https://stanford-earthsys115.github.io/earthsys115-project-template/ and the comparison of versions is at https://stanford-earthsys115.github.io/earthsys115-project-template/compare.html. The AI renamed the repositories; the instructor renamed the organization, which GitHub only allows from its settings page. Links in the README and on the course's Canvas page were changed to match. Addresses in the entries below are the earlier ones and are left as written.
+
+**How it was checked:**
+
+- By the AI: the organization and repository names were read back from GitHub after each rename, and the story and comparison pages were loaded at their new addresses.
+
+**What we kept, changed or threw out, and why:** Nothing in the story changed.
+
+**Not yet checked:**
+
+- Nothing new. The open items in the entries below still stand.
+
+---
+
+### 2026-12-02 · Publishing · who: S. Davis (instructor) · version: v0.2 (no change to the story)
+
 **Kind of change:** process (the repository moves to the class organization, so its addresses change)
 
 **Tool:** Claude (Anthropic), in Claude Code
