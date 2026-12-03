@@ -18,7 +18,7 @@ Each folder has a short README that says what belongs in it.
 
 The repository starts with a complete example: *The best places to fight fire before it starts*, a story about where treating wildfire fuels pays off in California, with its data, charts and methods note. Read it to see what a finished project looks like, then replace it with your own.
 
-See it live: [the example story](https://stanford-ess115.github.io/ess115-project-template/) and [how it changed between versions](https://stanford-ess115.github.io/ess115-project-template/compare.html). The requests behind each change are in `AI_LOG.md`.
+See it live: [the example story](https://stanford-ess115.github.io/earthsys115-project-template/) and [how it changed between versions](https://stanford-ess115.github.io/earthsys115-project-template/compare.html). The requests behind each change are in `AI_LOG.md`.
 
 ---
 
@@ -29,7 +29,7 @@ GitHub is where researchers, programmers and journalists keep projects that chan
 ### Phase 1 group: create the project's repository
 
 1. **Make an account** at [github.com/signup](https://github.com/signup). Any email works.
-2. Open the class template repository and click **Use this template → Create a new repository**. Choose a short name (for example `ess115-smoke-days`). One person does this; the repository belongs to their account.
+2. Open the class template repository and click **Use this template → Create a new repository**. Choose a short name (for example `earthsys115-smoke-days`). One person does this; the repository belongs to their account.
 3. **Add your group.** Go to **Settings → Collaborators → Add people** and invite each member by GitHub username. Add your TA as well.
 
 ### Making changes
@@ -53,7 +53,7 @@ Before you hand off, make sure everything is committed, your phase folder has it
 
 ### Phase 5 group: publish the story
 
-Go to **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and save. After a minute or two GitHub shows your story's address, something like `https://yourname.github.io/ess115-smoke-days/`. That link is what you share. The site updates about a minute after each commit.
+Go to **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and save. After a minute or two GitHub shows your story's address, something like `https://yourname.github.io/earthsys115-smoke-days/`. That link is what you share. The site updates about a minute after each commit.
 
 ### Previewing on your own computer (optional)
 
