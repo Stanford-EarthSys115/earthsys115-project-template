@@ -12,6 +12,7 @@ This is the home of one class research project. It holds everything about the pr
 | Every handoff | `receipt-memos/` | The receiving group's one-page memo on what it inherited |
 | Every phase | `AI_LOG.md` | How you checked what an AI tool gave you, and any use of the chat apps (start from `AI_LOG_TEMPLATE.md`) |
 | Every AI session | `ai-log/sessions/` | Written automatically while you use Claude Code or Codex here; never edit it |
+| For your AI assistant | `AGENTS.md` (and `CLAUDE.md`) | How Claude Code and Codex should help you here: explain changes, prompt for the AI log, good GitHub habits |
 
 Each folder has a short README that says what belongs in it.
 

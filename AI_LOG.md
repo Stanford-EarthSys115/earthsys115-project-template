@@ -16,6 +16,26 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ### 2026-12-13 · Template · who: S. Davis (instructor) · version: v0.2 (no change to the story)
 
+**Kind of change:** process (instructions for students' AI assistants)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** A file of instructions for the AI assistants students use in their project repositories, so the assistants prompt students to write in the AI log after substantive changes and steer them toward good habits with GitHub.
+
+**What it gave us:** `AGENTS.md`, which Codex reads directly and Claude Code reads through `CLAUDE.md`. It tells the assistant to explain its changes, never invent sources or numbers, make results checkable, prompt for an `AI_LOG.md` entry after substantive changes (drafting it but leaving "How we checked it" to the student), leave the session records alone, and encourage fetching first, small commits with clear messages, pushing before stopping, working in the current phase's folder, small files, no force pushes, and a handoff note. It also restates that AI is not allowed on homework or the midterm.
+
+**How it was checked:** By the instructor: not yet. By the AI: read against the project description, the template README and the session-record setup for conflicts.
+
+**What we kept, changed or threw out, and why:** The file names no deadline time, because the time of the phase deadline is under discussion; it points to the syllabus instead.
+
+**Not yet checked:**
+
+- How closely each assistant follows these instructions in practice. The teaching team's test drive should try a substantive change and see whether the assistant asks for a log entry.
+
+---
+
+### 2026-12-13 · Template · who: S. Davis (instructor) · version: v0.2 (no change to the story)
+
 **Kind of change:** process (AI sessions are now recorded automatically)
 
 **Tool:** Claude (Anthropic), in Claude Code
