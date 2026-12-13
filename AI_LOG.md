@@ -14,6 +14,35 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ---
 
+### 2026-12-13 · Template · who: S. Davis (instructor) · version: v0.2 (no change to the story)
+
+**Kind of change:** process (AI sessions are now recorded automatically)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** To record students' work with AI coding assistants automatically, as a record the teaching team can grade, in place of logs students keep by hand, and in a form students cannot quietly edit. Then, since GitHub cannot refuse a push from someone who has not switched the recording on, to make recording a course rule backed by an automatic flag.
+
+**What it gave us:**
+
+- `.ai-log/record.py`, run by Claude Code (`.claude/settings.json`) and Codex (`.codex/hooks.json`) once a student trusts the repository's settings. It writes one file per session in `ai-log/sessions/`: every prompt as typed, and every file the assistant changed or command it ran. It only ever adds to the end of a file.
+- `.ai-log/check.py`, run on every push by `.github/workflows/ai-log-check.yml`. It marks a push as failed if a session record was deleted or had lines changed, if the recorder or its settings were changed, or if history was rewritten. It adds a note, not a failure, when code changed with no session recorded, since that is fine for code written by hand.
+- A matching command for the teaching team, `phase_check.py ailog`, which uses the teaching team's own copy of the check, so editing the copy in a project repository changes nothing.
+- `README.md` and `AI_LOG_TEMPLATE.md` now say that prompts are recorded automatically, and that `AI_LOG.md` is for how each result was checked and for use of the chat apps.
+
+**How it was checked:**
+
+- By the AI: the recorder was fed made-up sessions from both tools (prompts, file writes, edits, commands, a Codex patch, a malformed message) and its files were read; the check was run on seven made-up pushes (an honest push, a record that grew, an edited record, a deleted record, code with no record, a changed recorder, and a force push) and flagged each one correctly.
+
+**What we kept, changed or threw out, and why:** Records are built from the events as they happen rather than summarized by an AI afterwards, because the prompts themselves are better evidence and Codex allows only a second or two for a script at the end of a session.
+
+**Not yet checked:**
+
+- Neither tool has yet run the recorder in a real session; that is the first item in the teaching team's test drive.
+- Windows. The settings assume `python3` is available, which it may not be on a Windows laptop.
+- Whether Claude Code asks separately to approve the repository's hooks after the folder is trusted. Codex does: its `/hooks` screen must be used once to trust them.
+
+---
+
 ### 2026-12-02 · Publishing · who: S. Davis (instructor) · version: v0.2 (no change to the story)
 
 **Kind of change:** process (the organization and repository are renamed, so the addresses change again)

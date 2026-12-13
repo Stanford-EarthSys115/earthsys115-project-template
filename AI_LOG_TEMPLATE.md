@@ -2,7 +2,7 @@
 
 When your group starts its project, copy this file over `AI_LOG.md` and begin your own log. `AI_LOG.md` as shipped is the real log of the example story, kept by the teaching team; read it to see the level of detail we expect.
 
-Keep one entry for every time your group used an AI tool on this project (writing, code, data, charts, or finding sources). Short entries are fine. This log is part of your phase grade: we grade how you checked what the AI gave you, not whether you used it.
+Sessions with Claude Code or Codex in this repository are recorded automatically in `ai-log/sessions/`, prompts and all, so you do not copy prompts here. Keep one entry here for each substantive result an AI tool gave your group (writing, code, data, charts, or finding sources), saying how you checked it, and one for each use of the Claude or ChatGPT chat apps, which are not recorded automatically. Short entries are fine. This log is part of your phase grade: we grade how you checked what the AI gave you, not whether you used it.
 
 Copy the block below for each new entry, newest at the top.
 
@@ -12,9 +12,9 @@ Copy the block below for each new entry, newest at the top.
 
 **Kind of change:** (substantive, aesthetic, or process)
 
-**Tool:** (e.g., Claude, ChatGPT, Copilot)
+**Tool:** (e.g., Claude Code, Codex, the Claude or ChatGPT chat app)
 
-**What we asked:** (paste the prompt, or summarize it in one or two sentences)
+**What we asked:** (for Claude Code or Codex, name the session file in `ai-log/sessions/`; for a chat app, paste the prompt or summarize it in one or two sentences)
 
 **What it gave us:** (one or two sentences; link the commit if it changed files)
 
