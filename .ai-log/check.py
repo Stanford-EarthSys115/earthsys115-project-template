@@ -25,6 +25,7 @@ import subprocess
 import sys
 
 SESSIONS = "ai-log/sessions/"
+RECORD = re.compile(r"^ai-log/sessions/\d{4}-\d\d-\d\d-\d{4}-[^/]+\.md$")
 RECORDER = (".ai-log/", ".claude/settings.json", ".codex/hooks.json", ".github/workflows/ai-log-check.yml")
 CODE = re.compile(r"\.(py|r|rmd|qmd|ipynb|js|mjs|ts|html|css|sql|jl|m|sh)$", re.I)
 ZERO = "0" * 40
@@ -53,10 +54,10 @@ def check(base, head):
         status, _, path = ln.partition("\t")
         if "__pycache__/" not in path:
             changes.append((status[:1], path))
-    recorded = any(p.startswith(SESSIONS) and p.endswith(".md") and s in "AM" for s, p in changes)
+    recorded = any(RECORD.match(p) and s in "AM" for s, p in changes)
     code = []
     for s, p in changes:
-        if p.startswith(SESSIONS) and p.endswith(".md"):
+        if RECORD.match(p):
             if s == "D":
                 errors.append(("CHANGED RECORD", f"{p} was deleted"))
             elif s == "M":
@@ -107,7 +108,7 @@ def main():
             e, w = check(parents[0], sha)
             found += [(label, k, m, True) for k, m in e] + [(label, k, m, False) for k, m in w]
         added = git("log", "--first-parent", "--diff-filter=A", "--name-only", "--format=", *rng[1:-1], "HEAD", "--", SESSIONS)
-        paths = sorted({p for p in added.splitlines() if p.endswith(".md") and git("cat-file", "-e", f"HEAD:{p}", ok=True) is not None})
+        paths = sorted({p for p in added.splitlines() if RECORD.match(p) and git("cat-file", "-e", f"HEAD:{p}", ok=True) is not None})
         print(f"AI sessions recorded in this window: {len(paths)}")
         for person, (n, prompts, edits) in sorted(sessions(paths).items()):
             print(f"  {person}: {n} session(s), {prompts} prompt(s), {edits} file change(s)")
