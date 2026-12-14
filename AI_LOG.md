@@ -14,6 +14,24 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ---
 
+### 2026-12-14 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
+
+**Kind of change:** process (how to approach the writing)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** Teach the instructor's approach to writing: outline first, on paper or in a blank document, answering why the project was worth doing, what background a reader needs, what was not known and why it was worth knowing, what was done, what was found (plainly and objectively first), and what it means; then circle back for a 150-word summary that is a small version of all of it.
+
+**What it gave us:** `OUTLINE.md`, filled in as the outline behind the example story, with a 149-word summary and the headline and dek it was cut down to. A "Start with an outline" section in the README, and a line in `AGENTS.md` telling students' assistants to help them outline by asking the questions rather than answering them.
+
+**How it was checked:** By the AI: every number in the outline and summary compared with `story.md` and `4-analysis/data/summary_stats.csv`; two loose phrasings corrected (the $7.5 billion is 40 percent of the net benefit from land where treatment pays, not of the total; the 82 percent smoke share is for the highest-ranked areas of Plumas and Sierra counties). By the instructor: not yet.
+
+**What we kept, changed or threw out, and why:** The story's summary maps onto the headline and dek, since a scrolling story has no abstract.
+
+**Not yet checked:** Whether the outline reads as how the instructor would have outlined this story.
+
+---
+
 ### 2026-12-14 · Template and story · who: S. Davis (instructor) · version: v0.3
 
 **Kind of change:** substance (a new figure) and process (how figures are made and handed on)

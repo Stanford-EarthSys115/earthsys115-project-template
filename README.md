@@ -8,7 +8,7 @@ This is the home of one class research project. It holds everything about the pr
 | 2. Literature review | `2-literature/` | What is known, what is not, and the sources |
 | 3. Plan | `3-plan/` | Data, methods and expected result, ready for someone else to carry out |
 | 4. Analysis | `4-analysis/` | Code, clean data, and the figures with the scripts that make them |
-| 5. Write-up | `story.md`, `METHODS.md` | A scrolling data story and a two-page methods note |
+| 5. Write-up | `OUTLINE.md`, `story.md`, `METHODS.md` | An outline first, then a scrolling data story and a two-page methods note |
 | Every handoff | `receipt-memos/` | The receiving group's one-page memo on what it inherited |
 | Every phase | `AI_LOG.md` | How you checked what an AI tool gave you, and any use of the chat apps (start from `AI_LOG_TEMPLATE.md`) |
 | Every AI session | `ai-log/sessions/` | Written automatically while you use Claude Code or Codex here; never edit it |
@@ -70,6 +70,19 @@ python3 -m http.server 8000
 ## 2. Writing the story: `story.md`
 
 The story is one text file. You write paragraphs as you would anywhere, and mark the special parts with a few plain symbols. Open `story.md` beside this section to follow along.
+
+### Start with an outline
+
+Before writing any of the story, outline it in `OUTLINE.md` (or on paper, photographed into that file). Answer these in order, in short notes:
+
+1. **Why was this worth doing?**
+2. **What does a reader need to know first?** The background, in a few points.
+3. **What was not known, and why was it worth knowing?** Together with the first two, this is your opening.
+4. **What did you do?** The method, in a few lines. `METHODS.md` has the details.
+5. **What did you find?** Plainly and with numbers, before any interpretation.
+6. **What does it mean, or what could it mean?** Implications, and the limits.
+
+Then plan which part of the story covers each answer, and which figure goes with it. Write the story from the outline. Last, come back and write a summary of about 150 words, a small version of the whole story with a sentence or two per question, and cut it down to the headline and the dek. The example `OUTLINE.md` is the outline behind the example story.
 
 ### The top section
 
