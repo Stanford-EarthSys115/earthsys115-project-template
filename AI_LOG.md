@@ -14,6 +14,24 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ---
 
+### 2026-12-14 · Template and story · who: S. Davis (instructor) · version: v0.3
+
+**Kind of change:** substance (a new figure) and process (how figures are made and handed on)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** Teach several ways to make figures (sketch on paper first, try several versions and choose, finish by hand where it helps) and require dedicated code for each figure, without requiring every figure to be a chart file read from a CSV.
+
+**What it gave us:** A new `:::image` block in `js/scrolly.js` for figures saved as pictures (PNG, SVG or JPG), with a required `alt:` line. A new folder `4-analysis/figures/` with a README (sketches, drafts, one script per figure, and a list of any hand edits), and an example script, `latitude_bands.py`, that draws the share of land where treatment pays in each degree of latitude from `data/net_benefit_by_latitude.csv`. The story shows that figure at the end of the map section. The README, `4-analysis/README.md` and `AGENTS.md` now describe both routes: a finished picture with its script, or a chart file for charts that change as the reader scrolls.
+
+**How it was checked:** By the AI: the figure's bars and percentages match `net_benefit_by_latitude.csv` row by row; the 38° N line is the split used elsewhere in the story; the story renders with no error box and the image block draws the figure, note, caption and "Show the data" button (snapshot `log-snapshots/v0.3-figure.png`). A missing picture shows an error naming the file. By the instructor: not yet.
+
+**What we kept, changed or threw out, and why:** Kept the chart files for the scrolling sections, which need them. Figures in the story body may now be pictures, as long as the script that makes them is in the repository.
+
+**Not yet checked:** How the figure reads on a phone (its labels may be small), and in dark mode, where the figure keeps a white background.
+
+---
+
 ### 2026-12-13 · Template · who: S. Davis (instructor) · version: v0.2 (no change to the story)
 
 **Kind of change:** process (instructions for students' AI assistants)

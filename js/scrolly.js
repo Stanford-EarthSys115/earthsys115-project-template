@@ -103,7 +103,7 @@
     }).filter(Boolean);
   }
 
-  var RESERVED = { chart: 1, title: 1, subtitle: 1, note: 1, legend: 1, table: 1 };
+  var RESERVED = { chart: 1, title: 1, subtitle: 1, note: 1, legend: 1, table: 1, image: 1, alt: 1 };
 
   function splitSettings(settings) {
     var out = { params: {} };
@@ -187,8 +187,9 @@
         i++; // skip closing :::
         if (kind === "scrolly") blocks.push(parseScrolly(inner, innerStart, startLine));
         else if (kind === "chart") blocks.push(parseChart(inner, startLine));
+        else if (kind === "image") blocks.push(parseImage(inner, startLine));
         else if (kind === "sources") blocks.push(parseSources(inner));
-        else throw StoryError(startLine, "\":::" + kind + "\" is not a block type. Use :::scrolly, :::chart or :::sources.");
+        else throw StoryError(startLine, "\":::" + kind + "\" is not a block type. Use :::scrolly, :::chart, :::image or :::sources.");
         continue;
       }
       if (t === ":::") throw StoryError(i + 1, "this ::: closes a block, but no block is open. Delete it, or add the opening line (for example :::scrolly).");
@@ -224,6 +225,14 @@
     var b = readBody(inner), s = splitSettings(b.settings);
     if (!s.chart) throw StoryError(startLine, "this :::chart block needs a line like \"chart: name-of-chart\" right under it.");
     s.type = "chart"; s.caption = toParas(b.text);
+    return s;
+  }
+
+  function parseImage(inner, startLine) {
+    var b = readBody(inner), s = splitSettings(b.settings);
+    if (!s.image) throw StoryError(startLine, "this :::image block needs a line like \"image: images/my-figure.png\" right under it.");
+    if (!s.alt) throw StoryError(startLine, "this :::image block needs an \"alt:\" line saying what the figure shows, for readers who cannot see it.");
+    s.type = "image"; s.caption = toParas(b.text);
     return s;
   }
 
@@ -464,6 +473,25 @@
       .catch(function (e) { chartError("chart \"" + b.chart + "\"", e, box); });
   }
 
+  // A finished figure saved as a picture (PNG, SVG or JPG), for figures made in
+  // Python, R, MATLAB or Excel, or finished by hand. Settings: image, alt, title,
+  // subtitle, note, table.
+  function buildImage(b) {
+    var f = el("figure", "figure figure-image");
+    f.innerHTML = chartHead(b.title, b.subtitle, b.legend);
+    var img = el("img", "figure-img");
+    img.src = b.image; img.alt = b.alt; img.loading = "lazy";
+    img.onerror = function () {
+      var m = el("div", "error", "<strong>A picture could not be shown</strong><p><code>" + esc(b.image) + "</code> was not found. Check the file name and folder in story.md.</p>");
+      img.replaceWith(m);
+    };
+    f.appendChild(img);
+    if (b.note) f.appendChild(el("p", "chart-note", inline(b.note)));
+    if (b.caption && b.caption.length) f.appendChild(el("figcaption", "caption", paras(b.caption)));
+    root.appendChild(f);
+    if (b.table) addTable(f, b.table);
+  }
+
   function buildScrolly(b, i) {
     var sec = el("section", "scrolly");
     var graphic = el("div", "graphic");
@@ -622,6 +650,7 @@
       if (b.type === "text") buildText(b);
       else if (b.type === "scrolly") buildScrolly(b, i);
       else if (b.type === "chart") buildFigure(b, i);
+      else if (b.type === "image") buildImage(b);
       else if (b.type === "sources") buildSources(b);
     });
   }).catch(function (e) {

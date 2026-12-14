@@ -80,6 +80,17 @@ South of the line the picture flips. Benefits exceed costs on only ==pos:39 perc
 
 :::
 
+:::image
+image: 4-analysis/figures/latitude-bands.png
+alt: Horizontal bars, one per degree of latitude from 32 to 42 degrees north. North of 38 degrees, benefits exceed costs on 74 to 93 percent of the land; south of it, on 26 to 55 percent.
+title: Treatment pays almost everywhere in the north
+subtitle: Share of analyzed land where first-year benefits exceed the one-time cost, by degree of latitude
+note: Made by 4-analysis/figures/latitude_bands.py from the study's net-benefit grid.
+table: 4-analysis/data/net_benefit_by_latitude.csv
+
+The change is sharp at about 38° N, the latitude of San Francisco.
+:::
+
 ## Why the north? Follow the smoke
 
 A wildfire's damage does not stop at the fire line. Smoke from a fire in a remote forest can drift over millions of people, and the study counts the resulting hospital visits and early deaths as costs of that fire. When the authors looked closely at a forested part of Plumas and Sierra counties, avoided smoke accounted for **82 percent** of the benefits in the highest-ranked areas. Even in the parts of Los Angeles and Santa Barbara they examined, where homes are close to the fuel, smoke made up 77 and 69 percent.

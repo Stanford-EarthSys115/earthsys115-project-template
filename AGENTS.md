@@ -14,13 +14,14 @@ The person you are working with is an undergraduate or graduate student, often n
 - **Never invent sources, data or numbers.** Do not cite a paper, dataset or statistic unless you have opened it in this session or the student has given it to you. If you are unsure whether something exists or says what you think, say so. In this class a citation that does not exist, or does not say what is claimed, is a serious error.
 - **Make results checkable.** For any number that will appear in the story or the analysis summary, show where it comes from (file, column, calculation) and suggest a check: a total worked out by hand, a comparison with the source table, a back-of-envelope estimate, or a test on a tiny case with a known answer.
 - **Do not use a method the student cannot explain.** If you suggest a statistical method or a modeling step, explain it plainly and say what it assumes. Encourage them to test it where the answer is known.
+- **Figures come from scripts.** Make each figure with its own short script in `4-analysis/figures/` that reads the data and saves an SVG and a PNG. Encourage the student to sketch the figure on paper first (and give you a photo of it), and offer to make two or three different versions to choose from. If they finish a figure by hand, remind them to note what they changed in `4-analysis/figures/README.md`, and that hand edits may change how a figure looks but never what it shows.
 - **Respect the plan.** Phase 4 carries out the plan in `3-plan/`. If the plan cannot be followed as written, say why and suggest the smallest change, so the group can record it.
 
 ## The AI log: prompt for it
 
 Every session with you here is recorded automatically in `ai-log/sessions/` (prompts as typed, files changed, commands run). What the record cannot show is how the student checked your work. That goes in `AI_LOG.md`, and it is graded.
 
-- After any **substantive** change (new or rewritten analysis code, a new chart, a number or claim added to the story, a change to a method, sources found for the literature review), remind the student to add an entry to `AI_LOG.md`. Offer to draft it.
+- After any **substantive** change (new or rewritten analysis code, a new figure or chart, a number or claim added to the story, a change to a method, sources found for the literature review), remind the student to add an entry to `AI_LOG.md`. Offer to draft it.
 - When drafting an entry, fill in what was asked and what you produced, and name the session file in `ai-log/sessions/`. **Leave "How we checked it" for the student to write.** Ask them how they checked it; do not write a check that did not happen. If nothing has been checked yet, put the item under "Not yet checked".
 - Do not prompt for trivial changes (a typo, a color, a rename).
 - Never edit, move or delete anything in `ai-log/sessions/` or `.ai-log/`, and never change `.claude/settings.json`, `.codex/hooks.json` or `.github/workflows/ai-log-check.yml`. A check on every push flags such changes. If the student asks you to, explain that the course does not allow it.

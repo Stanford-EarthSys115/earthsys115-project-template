@@ -7,7 +7,7 @@ This is the home of one class research project. It holds everything about the pr
 | 1. Question | `1-question/` | The research question and why it matters |
 | 2. Literature review | `2-literature/` | What is known, what is not, and the sources |
 | 3. Plan | `3-plan/` | Data, methods and expected result, ready for someone else to carry out |
-| 4. Analysis | `4-analysis/` | Code, clean data, and one chart spec per figure |
+| 4. Analysis | `4-analysis/` | Code, clean data, and the figures with the scripts that make them |
 | 5. Write-up | `story.md`, `METHODS.md` | A scrolling data story and a two-page methods note |
 | Every handoff | `receipt-memos/` | The receiving group's one-page memo on what it inherited |
 | Every phase | `AI_LOG.md` | How you checked what an AI tool gave you, and any use of the chat apps (start from `AI_LOG_TEMPLATE.md`) |
@@ -169,13 +169,36 @@ If you see a box that says **There is a mistake in your story**, it names the li
 
 ---
 
-## 3. Data and charts: `4-analysis/`
+## 3. Data and figures: `4-analysis/`
 
 ### Data
 
 Put each dataset in `4-analysis/data/` as a CSV file with one header row. Keep the code that made it in `4-analysis/code/`. Say in `METHODS.md` where the raw data came from and when you got it.
 
-### Charts
+### Figures
+
+A figure can go in the story in two ways.
+
+**A finished picture** (PNG, SVG or JPG), made by a script in Python, R or MATLAB and finished by hand if that helps:
+
+```
+:::image
+image: 4-analysis/figures/latitude-bands.png
+alt: What the figure shows, for readers who cannot see it
+title: Treatment pays almost everywhere in the north
+subtitle: What is plotted, with units
+note: Made by 4-analysis/figures/latitude_bands.py.
+table: 4-analysis/data/net_benefit_by_latitude.csv
+
+A sentence or two on what the reader should see.
+:::
+```
+
+Keep the script that makes each figure in `4-analysis/figures/`, next to the figure, and say at the top of it what it reads and how to run it. If you finish a figure by hand (placing labels, adding a note), save the edited file next to the original and say what you changed in `4-analysis/figures/README.md`. Hand edits may change how a figure looks, never what it shows. `alt:` is required. `table:` is optional and adds a "Show the data" button.
+
+**A chart file**, for a chart that changes as the reader scrolls (every `:::scrolly` section uses one) or that shows values when tapped. These are described next.
+
+### Charts that change as you scroll
 
 Charts are written in [Vega-Lite](https://vega.github.io/vega-lite/), a standard way to describe a chart in a text file. To make a new one:
 

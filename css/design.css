@@ -286,6 +286,13 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
   background: var(--surface);
   border-top: 2px solid var(--ink);
 }
+.figure-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: var(--s-3);
+  background: #fff; /* figures made elsewhere assume a white page, also in dark mode */
+}
 .figure .caption {
   font-size: var(--t-sm);
   color: var(--ink-2);
