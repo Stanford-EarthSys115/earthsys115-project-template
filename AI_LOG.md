@@ -16,6 +16,24 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ### 2026-12-14 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
 
+**Kind of change:** process (how to choose a question)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** Teach the instructor's way of choosing a research question: ask whether the answer would matter, whether it interests you, and whether it can be answered, in that order. Importance comes first (who would want the answer, how much it could change their decision, whether it could be more useful or useful in more places and for longer, whether it is an obvious next step that others are bound to take). Whether it can be answered comes last, so that students ask questions they don't yet know how to answer.
+
+**What it gave us:** A rewritten `1-question/README.md` that asks for the three in that order, with the example question worked through, and a line in `AGENTS.md` telling students' assistants to ask these questions rather than propose questions, and not to steer students away from a question because they are unsure the data exists.
+
+**How it was checked:** By the AI: the example reasoning uses only claims made in the story. By the instructor: not yet.
+
+**What we kept, changed or threw out, and why:** Kept the list of questions set aside, which the next group needs.
+
+**Not yet checked:** Nothing beyond the instructor's read.
+
+---
+
+### 2026-12-14 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
+
 **Kind of change:** process (how to approach the writing)
 
 **Tool:** Claude (Anthropic), in Claude Code
