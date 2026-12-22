@@ -14,6 +14,24 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ---
 
+### 2026-12-22 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
+
+**Kind of change:** process (what students who write their own code hand on)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** Add a requirements file to the template, to match new advice in the class guide for students who write their own code (pick an editor, list the packages the code needs, finish notebook work in a script).
+
+**What it gave us:** `4-analysis/code/requirements.txt`, listing the four packages the two example scripts import (numpy, xarray, netCDF4, matplotlib), without version numbers. Two lines in `4-analysis/README.md` saying what the file is for and how to install from it, and that final work in a notebook moves to a script.
+
+**How it was checked:** By the AI: the list was compared with the import lines of both scripts; the file was installed into a new, empty Python environment (Python 3.14.6; numpy 2.5.5, xarray 2026.12.0, netCDF4 1.7.6, matplotlib 3.11.2), and `figures/latitude_bands.py` ran there on a copy of the folder and wrote both figure files. By the instructor: not yet.
+
+**What we kept, changed or threw out, and why:** Left version numbers out, so the file stays easy for a beginner to read and edit. The versions that worked are recorded here in case a later one breaks a script.
+
+**Not yet checked:** `code/aggregate_net_benefit.py` was not run in the new environment, because its input grid is not in the repository. Nobody compared the figure made there with the one in the story. Not tried on Windows.
+
+---
+
 ### 2026-12-14 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
 
 **Kind of change:** process (how to choose a question)
