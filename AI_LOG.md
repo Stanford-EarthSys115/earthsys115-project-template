@@ -14,6 +14,24 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ---
 
+### 2026-12-25 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
+
+**Kind of change:** process (a deadline)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** Move the first receipt memo's deadline earlier in the syllabus (to Fri Feb 12 at 5:00pm), so it is no longer 72 hours after the handoff.
+
+**What it gave us:** One clause in `receipt-memos/README.md`: the memo is due within 72 hours, sooner for the first, and the syllabus gives each date.
+
+**How it was checked:** By the AI: the wording was compared with the new syllabus. By the instructor: not yet.
+
+**What we kept, changed or threw out, and why:** Kept dates out of the template, so they live in one place, the syllabus.
+
+**Not yet checked:** Nothing beyond the instructor's read.
+
+---
+
 ### 2026-12-22 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
 
 **Kind of change:** process (what students who write their own code hand on)
