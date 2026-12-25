@@ -16,6 +16,24 @@ When your group starts its own project, replace this file with a copy of `AI_LOG
 
 ### 2026-12-25 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
 
+**Kind of change:** process (how stories are revised after peer review)
+
+**Tool:** Claude (Anthropic), in Claude Code
+
+**What was asked:** The guide to reviewing draft stories did not say when the revising happens, and fixing a story in class is unrealistic. Have groups turn in short reactions and a plan to revise, then give them until the final deadline to carry it out.
+
+**What it gave us:** `REVISION_PLAN.md`, a blank half-page form with four headings (the point reviewers took from the draft, the comments that matter most, what we will change, what we will not change and why), and a mention in the README's table of phases. The form is left blank here because the example story has not been through a class peer review.
+
+**How it was checked:** By the AI: the headings and the deadline (Tues Mar 9, 5:00pm) match the class guide and the syllabus. By the instructor: not yet.
+
+**What we kept, changed or threw out, and why:** The deadline time and the four headings are the AI's proposal; the instructor asked for "short reactions and plans to revise" without naming either.
+
+**Not yet checked:** Whether half a page by 5:00pm on the day of the review is the right size and time.
+
+---
+
+### 2026-12-25 · Template · who: S. Davis (instructor) · version: v0.3 (no change to the story)
+
 **Kind of change:** process (a deadline)
 
 **Tool:** Claude (Anthropic), in Claude Code

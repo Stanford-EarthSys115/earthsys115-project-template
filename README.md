@@ -8,7 +8,7 @@ This is the home of one class research project. It holds everything about the pr
 | 2. Literature review | `2-literature/` | What is known, what is not, and the sources |
 | 3. Plan | `3-plan/` | Data, methods and expected result, ready for someone else to carry out |
 | 4. Analysis | `4-analysis/` | Code, clean data, and the figures with the scripts that make them |
-| 5. Write-up | `OUTLINE.md`, `story.md`, `METHODS.md` | An outline first, then a scrolling data story and a two-page methods note |
+| 5. Write-up | `OUTLINE.md`, `story.md`, `METHODS.md`, `REVISION_PLAN.md` | An outline first, then a scrolling data story and a two-page methods note. After the peer review of drafts, a half-page plan for revising the story |
 | Every handoff | `receipt-memos/` | The receiving group's one-page memo on what it inherited |
 | Every phase | `AI_LOG.md` | How you checked what an AI tool gave you, and any use of the chat apps (start from `AI_LOG_TEMPLATE.md`) |
 | Every AI session | `ai-log/sessions/` | Written automatically while you use Claude Code or Codex here; never edit it |
